@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv*/
+build/
+dist/
+
+# Training artifacts
+logs/
+wandb/
+outputs/
+*.pt
+*.onnx
+
+# Motion / terrain data — pulled from a registry, not versioned
+motions/
+*.npz
+*.npy
+*.obj
+
+# Editors / tooling
+.vscode/
+.idea/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Motion matching ships a small source motion and G1 robot geometry. Keep
+# these intentional assets even though generated motion/mesh files are ignored.
+!motion_matching/assets/robot_motions/
+!motion_matching/assets/robot_motions/*.npz
+!motion_matching/assets/robots/
+!motion_matching/assets/robots/**
+
+# SuperMimic ships G1 MJCF robot geometry (including half_sphere.obj).
+!supermimic_parkour/supermimic_parkour/assets/
+!supermimic_parkour/supermimic_parkour/assets/**
+
+# User-specific optional service configuration
+.env.local
+
+# Local reproduction environment and account-independent run outputs.
+.runtime/
+.cache/
+data/
+downloads/
+php_teachers.local.json
+.snapshots/
+.env
+supermimic_parkour/.repro/
+videos_mujoco/
+videos_isaac/
+*.mp4
+
+/weights/
+*.log

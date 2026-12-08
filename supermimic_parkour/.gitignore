@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+.repro/
+build/
+dist/
+logs/
+data/
+*.pt
+MUJOCO_LOG.TXT

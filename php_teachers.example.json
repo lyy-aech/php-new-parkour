@@ -1,0 +1,7 @@
+{
+  "locomotion": "/absolute/path/to/locomotion/model_19999.pt",
+  "low-step": "/absolute/path/to/low-step/model_19999.pt",
+  "high-step": "/absolute/path/to/high-step/model_19999.pt",
+  "low-climb-76": "/absolute/path/to/low-climb-76/model_19999.pt",
+  "high-climb-76": "/absolute/path/to/high-climb-76/model_19999.pt"
+}
